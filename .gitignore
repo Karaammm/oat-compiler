@@ -1,0 +1,37 @@
+# Build and test artifacts
+_build/
+**/_build/
+output/
+**/output/
+*.native
+*.byte
+*.cmi
+*.cmo
+*.cmx
+*.cmxa
+*.cma
+*.o
+*.obj
+a.out
+*.zip
+*.tar.gz
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Editor and OS metadata
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+.merlin
+.ocamlinit
+
+# Keep source fixtures and generated-looking source-readable files
+!*.ll
+!*.oat
+!*.s
